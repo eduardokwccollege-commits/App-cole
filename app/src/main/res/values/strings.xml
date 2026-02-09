@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">appkwc</string>
+    <string name="welcome_message">¡Bienvenido, %1$s!</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string-array name="user_roles">
+        <item>Alumno</item>
+        <item>Padre de Familia</item>
+        <item>Profesor</item>
+        <item>Director</item>
+        <item>Área Administrativa</item>
+    </string-array>
+    <string-array name="student_grades">
+        <item>Todos los grados</item> <!-- AÑADE ESTA LÍNEA -->
+        <item>1º Grado</item>
+        <item>2º Grado</item>
+        <item>3º Grado</item>
+        <item>4º Grado</item>
+        <item>5º Grado</item>
+        <item>6º Grado de Primaria</item>
+        <item>1º Grado de Secundaria</item>
+        <item>2º Grado de Secundaria</item>
+        <item>3º Grado de Secundaria</item>
+        <item>4º Grado de Secundaria</item>
+        <item>5º Grado de Secundaria</item>
+    </string-array>
+    <string name="back_to_dashboard">Volver al Panel de Control</string>
+    <string name="student_attendance_title">Asistencia de Alumnos</string>
+</resources>

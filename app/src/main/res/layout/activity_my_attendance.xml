@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kwc_light_gray"
+    android:orientation="vertical"
+    tools:context=".MyAttendanceActivity">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:drawableStart="@drawable/ic_chevron_left_24"
+        android:drawablePadding="8dp"
+        android:gravity="center_vertical"
+        android:text="Volver al Panel"
+        android:textColor="#0a2342" />
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:textColor="#0a2342"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:text="Mis Asistencias - Alejandro Vargas" />
+
+    <!-- Attendance History List -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/myAttendanceRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        tools:listitem="@layout/my_attendance_item" />
+
+</LinearLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "20563655991",
+    "project_id": "appcolegiokwc",
+    "storage_bucket": "appcolegiokwc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20563655991:android:ba6a2c62ad767088336eb2",
+        "android_client_info": {
+          "package_name": "com.example.appkwc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "20563655991-kk2hdebp20lsbh77cah2vks83d71imo9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.appkwc",
+            "certificate_hash": "fc77c3fed3185a40afe352e3885486741cf26b3e"
+          }
+        },
+        {
+          "client_id": "20563655991-4np6iooj2fcgdhardiq9kvq3eohrkbqc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRa6o5wrYSEBPvgKCbI3GK1GaD9-16GwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "20563655991-4np6iooj2fcgdhardiq9kvq3eohrkbqc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

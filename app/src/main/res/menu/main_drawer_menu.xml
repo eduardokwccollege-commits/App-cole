@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Mi Perfil" />
+    </group>
+
+    <item android:title="Panel de Control">
+        <menu>
+            <item
+                android:id="@+id/nav_courses"
+                android:icon="@android:drawable/ic_menu_agenda"
+                android:title="Cursos" />
+            <item
+                android:id="@+id/nav_students"
+                android:icon="@android:drawable/ic_menu_search"
+                android:title="Alumnos" />
+            <item
+                android:id="@+id/nav_calendar"
+                android:icon="@android:drawable/ic_menu_today"
+                android:title="Calendario" />
+            <item
+                android:id="@+id/nav_school_menu"
+                android:icon="@android:drawable/ic_menu_mapmode"
+                android:title="Menú Escolar" />
+            <item
+                android:id="@+id/nav_attendance"
+                android:icon="@android:drawable/ic_menu_recent_history"
+                android:title="Asistencia" />
+            <item
+                android:id="@+id/nav_chat"
+                android:icon="@android:drawable/ic_dialog_email"
+                android:title="Chat" />
+        </menu>
+    </item>
+
+    <item android:title="Sesión">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_menu_close_clear_cancel"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+</menu>

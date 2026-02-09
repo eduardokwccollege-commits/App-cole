@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <TextView
+        android:id="@+id/tv_teacher_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/kwc_text_dark"
+        android:gravity="center_vertical"
+        app:drawableStartCompat="@android:drawable/ic_menu_myplaces" 
+        app:drawableTint="@color/kwc_dark_blue"
+        android:drawablePadding="16dp"
+        tools:text="Nombre del Profesor" />
+
+</com.google.android.material.card.MaterialCardView>

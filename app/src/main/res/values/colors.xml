@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores personalizados de la App -->
+    <color name="kwc_dark_blue">#0a2342</color>
+    <color name="kwc_white">#FFFFFF</color>
+    <color name="kwc_text_dark">#333333</color>
+    <color name="kwc_text_gray">#888888</color>
+    <color name="kwc_light_gray">#E0E0E0</color>
+    <color name="kwc_background_gray">#F5F5F5</color>
+    <color name="kwc_divider_gray">#BDBDBD</color>
+    <color name="kwc_divider">#BDBDBD</color>
+    <color name="kwc_gold">#FFD700</color>
+    <color name="kwc_calendar_gray">#CCCCCC</color>
+
+    <!-- Colores para el Chat -->
+    <color name="whatsapp_sent_green">#DCF8C6</color>
+    <color name="whatsapp_received_white">#FFFFFF</color>
+    <color name="whatsapp_background">#ECE5DD</color>
+
+    <!-- Colores para los cursos -->
+    <color name="course_blue">#0077B6</color>
+    <color name="course_red">#D90429</color>
+    <color name="course_green">#52B788</color>
+    <color name="course_purple">#6A057F</color>
+    <color name="course_orange">#F77F00</color>
+    <color name="course_yellow">#FFC107</color>
+
+</resources>
